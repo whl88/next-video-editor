@@ -1,6 +1,7 @@
 # NextCut
 
 基于 Next.js 14 + React 18 的前端视频编辑器原型，支持视频导入、时间轴选区、AI 生成流程演示、撤销重做和导出进度模拟。
+![alt text](assets/image.png)
 
 ## 功能概览
 
